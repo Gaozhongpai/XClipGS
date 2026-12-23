@@ -12,7 +12,7 @@ Live at: https://gaozhongpai.github.io/XClipGS/
 
 ## Before publishing
 
-- [x] Accepted to **AAAI 2027**; venue badge and BibTeX (`@inproceedings`) updated.
+- [x] Accepted to **AAAI 2027** (selected for **oral** presentation); venue badge and BibTeX (`@inproceedings`) updated.
 - [x] Author list confirmed (matches arXiv).
 - [x] arXiv preprint posted at <https://arxiv.org/abs/2608.07760>; the arXiv
       button is live and the BibTeX entry cites it.

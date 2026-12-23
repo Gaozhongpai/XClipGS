@@ -44,6 +44,14 @@
   <script defer src="static/js/ndsplat-nav.js"></script>
 
   <style>
+    /* Oral-presentation pin inside the venue badge */
+    .nd-venue.has-pin { padding-right: .4rem; }
+    .nd-pin {
+      background: linear-gradient(135deg, #ffe08a, #f5a524); color: #3a2500;
+      font-weight: 800; letter-spacing: .14em; font-size: .68rem; line-height: 1;
+      padding: .32rem .7rem .3rem .78rem; border-radius: 999px; margin-left: .3rem;
+      box-shadow: 0 0 0 3px rgba(245,165,36,.22);
+    }
     /* XClipGS-specific accents on top of the NDSplat theme */
     .xc-video-cols video{width:100%;border-radius:12px;box-shadow:0 12px 32px -14px rgba(10,14,25,.45)}
     .xc-video-cols .vlabel{margin-top:.55rem;font-weight:650;font-size:1.02rem}
@@ -97,7 +105,7 @@
       <div class="container is-max-desktop">
         <div class="columns is-centered">
           <div class="column has-text-centered">
-            <span class="nd-venue"><span class="dot"></span>AAAI 2027</span>
+            <span class="nd-venue has-pin"><span class="dot"></span>AAAI 2027<span class="nd-pin">Oral</span></span>
             <h1 class="title is-1 publication-title">XClipGS: Exact Half-Space Clipping for Medical Volume Gaussian Splatting</h1>
             <div class="is-size-5 publication-authors">
               <span class="author-block">
@@ -412,7 +420,7 @@
           <span class="nd-rel-desc">Direct conditional parameterization &mdash; kernel-agnostic, up to 7.7&times; faster slicing.</span>
         </a>
         <a class="nd-rel is-self" href="https://arxiv.org/abs/2608.07760" target="_blank" rel="noopener">
-          <span class="nd-rel-venue">AAAI 2027</span>
+          <span class="nd-rel-venue">AAAI 2027 &middot; Oral</span>
           <span class="nd-rel-name">XClipGS</span>
           <span class="nd-rel-desc">Exact, training-free half-space clipping with clip-aware interior supervision.</span>
         </a>
